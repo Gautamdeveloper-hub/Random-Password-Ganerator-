@@ -1,0 +1,95 @@
+.div{
+  border-radius: 10px;
+  padding: 20px 20px;
+  background-color: #ffffff11;
+  width:25vw;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top:40px;
+  border: 1PX solid  #c4b4ffcc;
+}
+.div:hover{
+  transform: translateY(-5px);
+  transition: 0.3S;
+}
+
+  
+.span{
+
+  color: #c4b4ffcc;
+  font-size: 14px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+    
+
+
+  
+.CardHead{
+
+  font-size: 18px;
+  color: #fff;
+  font-weight: 600;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+
+ 
+  .cardPara{
+    color: #fff9;
+    font-size: 14px;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+  @media (max-width:1024px) {
+
+   .div{
+  border-radius: 10px;
+  padding: 20px 20px;
+  background-color: #ffffff11;
+  width:80vw;
+  display: inline-flex;
+  flex-direction: column;
+  
+
+
+  margin-top:40px;
+}
+
+  
+.span{
+
+  color: #c4b4ffcc;
+  font-size: 14px;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+    
+
+
+  
+.CardHead{
+
+  font-size: 18px;
+  color: #fff;
+  font-weight: 600;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+
+ 
+  .cardPara{
+    color: #fff9;
+    font-size: 14px;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+    
+  }
+   @media (max-width:768px) {
+
+    
+  }
+   @media (max-width:480px) {
+
+    
+  }

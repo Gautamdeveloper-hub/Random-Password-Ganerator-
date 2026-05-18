@@ -1,0 +1,312 @@
+
+
+:root{
+ --font-family:Inter, system-ui, -apple-system, sans-serif ;
+ --background: #0f172b;
+}
+.heroSection{
+  background-color: var(--background);
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  padding: 4rem 0rem;
+}
+
+.dotDiv{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #ffffff1a;
+  border: 1px solid rgba(255, 255, 255, 0.368);
+  border-radius: 20px;
+  padding: 5px 20px;
+
+}
+
+.dot{
+  background-color:#00bc7d;
+  height: 5px;
+  width: 5px;
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite ;
+}
+
+@keyframes pulse {
+  0%{
+   opacity: 1;
+  }
+
+  50%{
+    opacity: 0.6;
+  }
+  100%{
+    opacity: 1;
+  }
+  
+}
+
+.dotText{
+  color: #ffffffb3;
+  font: 400;
+  font-size: 14px;
+}
+
+.secHead{
+  color: whitesmoke;
+  font-size: 70px;
+  font-weight: 700;
+  font-family: var(--font-family);
+  text-align: center;
+  line-height: 70px;
+  
+}
+.lightColor{
+  background: linear-gradient( to right,#ad46ff, #1447e6 );
+  background-clip: text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color: transparent;
+}
+.paraSec{
+  color: #ffffffa6;
+  font-family: var(--font-family);
+  font-size: 18px;
+  text-align: center;
+  line-height: 28px;
+  width: 42%;
+}
+.passwordGenarator{
+  background-color: rgba(255, 255, 255, 0.137);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  width: 30vw;
+  gap: 20px;
+}
+.inputField{
+  display: flex;
+  gap: 10px;
+}
+
+label{
+  color: whitesmoke;
+}
+.input{
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 5px;
+  width: 15vw;
+  background-color: rgba(255, 255, 255, 0.099);
+}
+.btn{
+  border: none;
+    background-color: transparent;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.copy{
+  color:white ;
+    font-size: 20px;
+
+}
+.refresh{
+  color:white ;
+  font-size: 20px;
+}
+.checkBox{
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+
+.security{
+  padding: 4rem 10rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  background-color: var(--background);
+
+}
+.heading{
+  font-size: 36px;
+  font-family: var(--font-family);
+  color: whitesmoke;
+  font-weight: 700;
+     text-align: center;
+
+}
+.spanHead{
+  background:linear-gradient( to right ,#00bc7d,  #1447e6);
+  background-clip: text;
+  -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+  
+
+}
+.para{
+  color: #ffffffa6;
+  font-size: 16px;
+  font-family: var(--font-family);
+    text-align: center;
+}
+
+
+.grid{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px;
+  justify-content: center;
+
+}
+
+
+
+
+
+
+
+
+@media (max-width:1024px) {
+  .heroSection{
+  padding: 4rem 0rem;
+}
+
+
+.secHead{
+  font-size: 30px;
+ 
+}
+.paraSec{
+  font-size: 18px;
+  width: 60%;
+}
+.passwordGenarator{
+  padding: 2rem 1rem;
+  width: 50vw;
+
+}
+.inputField{
+  display: flex;
+  gap: 10px;
+}
+
+.input{
+  width: 30vw;
+}
+
+.security{
+  padding: 4rem 1rem;
+}
+
+
+.para{
+  color: #ffffffa6;
+  font-size: 16px;
+  font-family: var(--font-family);
+}
+
+
+.grid{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+  
+}
+
+@media (max-width:768px) {
+  .heroSection{
+  padding: 4rem 0rem;
+}
+
+
+.secHead{
+  font-size:46px;
+  line-height: 50px;
+ 
+}
+.paraSec{
+  font-size: 18px;
+  width: 80%;
+}
+.passwordGenarator{
+  padding: 2rem 1rem;
+  width: 80vw;
+
+}
+
+.inputField{
+  display: flex;
+  gap: 10px;
+}
+
+
+.input{
+  width: 50vw;
+}
+
+  
+}
+
+@media (max-width:480px) {
+  .heroSection{
+  padding: 4rem 0.5rem;
+}
+
+
+.secHead{
+  font-size:36px;
+  line-height: 40px;
+ 
+}
+.paraSec{
+  font-size: 18px;
+  width: 100%;
+}
+.passwordGenarator{
+  padding: 2rem 1rem;
+  width: 95vw;
+
+}
+
+.security{
+  padding: 4rem 1rem;
+
+
+}
+
+
+.para{
+  color: #ffffffa6;
+  font-size: 16px;
+  font-family: var(--font-family);
+  text-align: center;
+}
+
+
+.grid{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+  
+}
+
+
+
+
+
